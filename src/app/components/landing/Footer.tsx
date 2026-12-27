@@ -1,9 +1,9 @@
 import logoMark from "../../../imports/1920WLight/2fa337d29bc6db1b8b19e40d899617ed65fc6c3d.png";
 
 const SERVICES_LINKS = [
-  { label: "AUTO APPLY", href: "#auto-apply" },
-  { label: "COVER LETTER BUILDER", href: "#cover-letter-builder" },
-  { label: "MOCK INTERVIEW", href: "#mock-interview" },
+  { label: "JOB MATCHING", href: "#services" },
+  { label: "APPLICATION FILLING", href: "#services" },
+  { label: "APPLICATION TRACKING", href: "#services" },
 ] as const;
 
 const COMPANY_LINKS = [
@@ -42,7 +42,7 @@ export default function Footer() {
               />
             </a>
             <p className="font-display text-[11px] tracking-[0.18em] text-white/55">
-              @2025 WORKAPPLY
+              © 2026 WORKAPPLY
             </p>
           </div>
 

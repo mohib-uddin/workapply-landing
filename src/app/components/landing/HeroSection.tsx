@@ -74,7 +74,11 @@ export default function HeroSection() {
               id="hero-heading"
               className="hero-heading font-display text-[#faf9f6]"
             >
-              Land Your Dream Job
+              We find the jobs.
+              <br />
+              We fill them out.
+              <br />
+              You hit submit.
             </h1>
 
             <a
@@ -110,11 +114,11 @@ export default function HeroSection() {
           <div className="hero-right">
             <div className="hero-divider" aria-hidden="true" />
             <h2 className="hero-subheading font-display text-[#faf9f6]">
-              Automate Your Job Application Process
+              Skip the Repetitive Forms
             </h2>
             <p className="hero-description text-[#faf9f6]/75">
-              Our AI-powered job search automation platform continuously finds and
-              applies to relevant job openings until you&rsquo;re hired.
+              WorkApply finds jobs that match your role, salary and location, and
+              fills out each application from your resume. You check it and send it.
             </p>
           </div>
         </div>
