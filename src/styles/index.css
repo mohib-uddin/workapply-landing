@@ -1285,3 +1285,9 @@ body {
 .font-display {
   font-family: var(--font-display);
 }
+
+/* Keep section headings clear of the fixed 64px navbar when a menu link jumps to them. */
+#services,
+#faq {
+  scroll-margin-top: 64px;
+}

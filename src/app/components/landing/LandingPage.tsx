@@ -20,31 +20,31 @@ gsap.registerPlugin(useGSAP);
 const PROCESS_COPY = [
   {
     title: "1 / Onboarding",
-    line1: "Upload your current resume to our platform. Choose your job search preferences: preferred locations, industries, minimum salary, and companies you want to avoid.",
-    line2: "We use this to build an accurate, high-signal profile before any outreach begins.",
+    line1: "Upload your resume and tell us what you want: job title, salary, location, and remote, hybrid or on-site.",
+    line2: "You answer the common questions once, and we reuse your answers.",
   },
   {
     title: "2 / Application",
-    line1: "We find matching roles and tailor each application to the job and company—cover letters, forms, and follow-ups handled for you.",
-    line2: "You stay in control while we keep volume and quality high without repetitive busywork.",
+    line1: "We find matching jobs and fill out each application from your resume and answers.",
+    line2: "If we don't know an answer, we leave it for you. You check everything and hit submit.",
   },
   {
-    title: "3 / Analytics",
-    line1: "Track applications, responses, and pipeline status in one place so you always know what is working.",
-    line2: "We refine strategy from real outcomes so your search improves week over week.",
+    title: "3 / Tracking",
+    line1: "See every application in one place: what is in your queue and what you have applied to.",
+    line2: "Don't like a job? Remove it from your queue.",
   },
   {
     title: "4 / Interview",
-    line1: "When interviews start, we help you prioritize opportunities and keep momentum through the final rounds.",
-    line2: "From first screen to offer, your process stays organized and you never lose a thread.",
+    line1: "Employers reply straight to you, because every application uses your own contact details.",
+    line2: "Look back at the jobs you applied to before each interview.",
   },
 ] as const;
 
 const FAQ_ANSWERS = [
-  "WorkApply blends automation with human recruiters: we target roles, personalize applications, and refine your pipeline so you can focus on interviews.",
-  "Human review keeps applications accurate and tailored. That typically beats fully unattended bulk applying for response quality and fit.",
-  "Yes. We are a real team, transparent about the process, and every search is actively managed—not a black box.",
-  "We work with clients globally and operate as a distributed team.",
+  "You upload your resume and choose what you want. We find matching jobs and fill out the applications. You check each one and hit submit.",
+  "Because it is your application. You see every answer before it goes out, and only you can confirm that it is true.",
+  "Yes. Nothing is submitted without you. If we don't know an answer, we leave it for you instead of making one up.",
+  "We are a distributed team. Right now, we match jobs in the United States.",
 ] as const;
 
 export default function LandingPage() {
@@ -70,6 +70,11 @@ export default function LandingPage() {
   const wireInteractions = useCallback(() => {
     const root = pageRef.current;
     if (!root) return () => {};
+
+    // The section wrappers are display:contents, so menu links need an id on
+    // the section inside them.
+    root.querySelector("[data-name='Process Section v2']")?.setAttribute("id", "services");
+    root.querySelector("[data-name='FAQ Section']")?.setAttribute("id", "faq");
 
     const processSection = root.querySelector(".landing-process-section");
     const onboarding = processSection?.querySelector<HTMLElement>("[data-name='Onboarding']");

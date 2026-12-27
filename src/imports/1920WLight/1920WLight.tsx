@@ -654,7 +654,7 @@ function H3FramerText() {
   return (
     <div className="content-stretch flex flex-col items-start pb-[0.59px] relative shrink-0 w-full" data-name="h3.framer-text">
       <div className="flex flex-col font-['Pavanam:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#faf9f6] text-[28px] w-full">
-        <p className="leading-[33.6px]">{`We’re building software to skip the job application process. `}</p>
+        <p className="leading-[33.6px]">{`We’re building software that takes the work out of job applications. `}</p>
       </div>
     </div>
   );
@@ -680,8 +680,8 @@ function PFramerText3() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="p.framer-text">
       <div className="flex flex-col font-['Pavanam:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#faf9f6] text-[20px] whitespace-nowrap">
-        <p className="leading-[24px] mb-0 whitespace-pre">{`We get to know you. We find jobs for you. We apply for you. We help you ace `}</p>
-        <p className="leading-[24px] whitespace-pre">your interview.</p>
+        <p className="leading-[24px] mb-0 whitespace-pre">{`We get to know you. We find jobs for you. We fill out the forms. `}</p>
+        <p className="leading-[24px] whitespace-pre">You hit submit.</p>
       </div>
     </div>
   );
@@ -699,7 +699,7 @@ function PFramerText4() {
   return (
     <div className="absolute content-stretch flex flex-col items-start left-0 right-0 top-[-1px]" data-name="p.framer-text">
       <div className="flex flex-col font-['Pavanam:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-left text-white tracking-[0.48px] whitespace-nowrap" role="link" tabIndex="0">
-        <p className="cursor-pointer leading-[19.2px]">VIEW SERVICES</p>
+        <p className="cursor-pointer leading-[19.2px]">HOW IT WORKS</p>
       </div>
     </div>
   );
@@ -737,7 +737,7 @@ function ArrowTopRightAlignStretch() {
 
 function ViewServices() {
   return (
-    <a className="content-stretch cursor-pointer flex gap-[2px] items-start relative shrink-0" href="https://inclusive-panther-832014.framer.app/services" target="_blank" data-name="View Services">
+    <a className="content-stretch cursor-pointer flex gap-[2px] items-start relative shrink-0" href="#services" data-name="View Services">
       <Text1 />
       <ArrowTopRightAlignStretch />
     </a>
@@ -1936,7 +1936,7 @@ function H3FramerText3() {
   return (
     <div className="content-stretch flex flex-col items-start pb-[0.59px] relative shrink-0 w-full" data-name="h3.framer-text">
       <div className="flex flex-col font-['Pavanam:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#faf9f6] text-[28px] whitespace-nowrap">
-        <p className="leading-[33.6px]">Why do you use human recruiters instead of having AI end-to-end apply without review?</p>
+        <p className="leading-[33.6px]">Why do I hit submit myself?</p>
       </div>
     </div>
   );
